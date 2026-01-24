@@ -19,7 +19,7 @@ This project answers that.
 
 👉 **Deployed App:**  
 **(https://ai-visibility-tracker-mu.vercel.app/)**
-
+free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
 ---
 
 ## 🎯 The Problem
