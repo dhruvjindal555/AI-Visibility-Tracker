@@ -18,7 +18,7 @@ This project answers that.
 ## 🌐 Live Demo
 
 👉 **Deployed App:**  
-**[PASTE YOUR DEPLOYED LINK HERE]**
+**(https://ai-visibility-tracker-mu.vercel.app/)**
 
 ---
 
