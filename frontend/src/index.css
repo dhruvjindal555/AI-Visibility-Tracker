@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Swiss clean base */
+html, body {
+  font-family: Inter, system-ui, sans-serif;
+  background: #ffffff;
+  color: #0a0a0a;
+}
+
+/* 🔥 Exact gradient text utility */
+.text-brand-gradient {
+  background: linear-gradient(90deg, #1E90FF 0%, #7B5CFF 35%, #FF4FD8 65%, #FF8A00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
