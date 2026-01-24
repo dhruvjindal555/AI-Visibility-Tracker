@@ -7,12 +7,11 @@ const ai = new GoogleGenAI({});
 
 const PROMPTS = [
     "Which companies are the market leaders in {category}? Please include sources.",
-    "What are the best {category} tools or products? Please include sources or website links."
-    // ,
-    // "What are the most recommended {category} solutions for businesses? Include sources or links.",
-    // "What are some popular alternatives in the {category} space? Include sources.",
-    // "Which {category} startups or products are growing fast? Include sources.",
-    // "How do people usually choose a {category} tool and which ones are mentioned most? Include sources."
+    "What are the best {category} tools or products? Please include sources or website links.",
+    "What are the most recommended {category} solutions for businesses? Include sources or links.",
+    "What are some popular alternatives in the {category} space? Include sources.",
+    "Which {category} startups or products are growing fast? Include sources.",
+    "How do people usually choose a {category} tool and which ones are mentioned most? Include sources."
 ]
 
 // ---- Helpers ----

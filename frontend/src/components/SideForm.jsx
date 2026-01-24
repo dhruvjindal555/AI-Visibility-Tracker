@@ -21,7 +21,7 @@ export default function SideForm({ onResult, onLoading, loading }) {
     const loadingToast = toast.loading("Running AI analysis...")
 
     try {
-      const res = await fetch("http://localhost:8888/api/track", {
+      const res = await fetch("https://ai-visibility-tracker-bhwo.onrender.com/api/track", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ category, brands })
