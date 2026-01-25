@@ -154,7 +154,7 @@ For each prompt, you get:
 ## 📥 Clone the Repository
 
 ```
-git clone https://github.com/your-username/ai-visibility-tracker.git
+git clone https://github.com/dhruvjindal555/ai-visibility-tracker.git
 cd ai-visibility-tracker
 ```
 ## 📦 Install Dependencies
