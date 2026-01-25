@@ -132,7 +132,7 @@ export default function SideForm({ onResult, onLoading, loading }) {
             type="submit"
             disabled={loading}
             className={`
-      w-full py-4 border border-black text-sm font-medium transition
+      w-full py-4 border border-black text-sm font-medium transition cursor-pointer
       ${loading
                 ? "bg-gray-200 text-gray-400 cursor-not-allowed"
                 : "bg-black text-white hover:bg-white hover:text-black"}
