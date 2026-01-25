@@ -27,7 +27,7 @@ export default function Home() {
                     <div className="">
                         <h1 className="text-[50px] leading-[0.95] font-semibold tracking-tight">
                             <span className="text-brand-gradient">
-                                The all-new AI Search Tool
+                                The all-new AI Visibility Tracker
                             </span>
                         </h1>
 
