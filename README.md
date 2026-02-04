@@ -233,5 +233,3 @@ ai-visibility-tracker/
 ---
 > If AI is the new Google, this tells you where your brand stands inside it.
 
-
-If you want, I can also **tighten this for internship submission** or **make it more engineering-impressive** without making it sound fake or marketing-heavy.
